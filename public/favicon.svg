@@ -1,0 +1,18 @@
+<svg width="64" height="64" viewBox="0 0 64 64" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="64" height="64" rx="16" fill="#191E1B"/>
+  <rect x="1" y="1" width="62" height="62" rx="15" stroke="#C7A879" stroke-opacity="0.3" stroke-width="2"/>
+  <defs>
+    <linearGradient id="sahoraGold" x1="12" y1="12" x2="52" y2="52" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stopColor="#DFCAA7" />
+      <stop offset="50%" stopColor="#C7A879" />
+      <stop offset="100%" stopColor="#9E7D47" />
+    </linearGradient>
+  </defs>
+  <path d="M32 10C20.9543 10 12 18.9543 12 30C12 35.5228 14.2381 40.5282 17.8447 44.1513L23.0847 38.9113C20.8282 36.6548 19.4118 33.4478 19.4118 30C19.4118 23.0475 25.0475 17.4118 32 17.4118C38.9525 17.4118 44.5882 23.0475 44.5882 30C44.5882 33.4478 43.1718 36.6548 40.9153 38.9113L46.1553 44.1513C49.7619 40.5282 52 35.5228 52 30C52 18.9543 43.0457 10 32 10Z" fill="url(#sahoraGold)"/>
+  <circle cx="32" cy="30" r="5" fill="url(#sahoraGold)" />
+  <path d="M32 21V23" stroke="#191E1B" stroke-width="1.5" stroke-linecap="round" />
+  <path d="M32 37V39" stroke="#191E1B" stroke-width="1.5" stroke-linecap="round" />
+  <path d="M23 30H25" stroke="#191E1B" stroke-width="1.5" stroke-linecap="round" />
+  <path d="M39 30H41" stroke="#191E1B" stroke-width="1.5" stroke-linecap="round" />
+  <path d="M25 48C27.2 49.5 29.5 50 32 50C34.5 50 36.8 49.5 39 48" stroke="url(#sahoraGold)" stroke-width="2.5" stroke-linecap="round"/>
+</svg>

@@ -1,0 +1,6 @@
+{
+  "name": "SAHORA — Connected Hospitality Platform",
+  "description": "Where Hospitality Meets Intelligence. Premium multi-restaurant dining discovery, intelligent reservations, MoodBite cravings engine, and unified hospitality floor operations.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

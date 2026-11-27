@@ -1,0 +1,46 @@
+@import "tailwindcss";
+
+@custom-variant dark (&:where(.dark, .dark *));
+
+:root {
+  --sahora-obsidian: #191E1B;
+  --sahora-champagne: #C7A879;
+  --sahora-champagne-light: #DFCAA7;
+  --sahora-champagne-dark: #A88959;
+  --sahora-warm-ivory: #EEE6D9;
+  --sahora-muted-sage: #727966;
+  --sahora-deep-espresso: #30251F;
+}
+
+@layer base {
+  html {
+    font-family: 'Plus Jakarta Sans', system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+    background-color: #191E1B;
+    color: #EEE6D9;
+  }
+
+  .font-serif-display {
+    font-family: 'Playfair Display', Georgia, serif;
+  }
+
+  .font-mono-numbers {
+    font-family: 'JetBrains Mono', monospace;
+    font-variant-numeric: tabular-nums;
+  }
+}
+
+/* Custom scrollbars for SAHORA luxury desktop experience */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+::-webkit-scrollbar-track {
+  background: #191E1B;
+}
+::-webkit-scrollbar-thumb {
+  background: rgba(199, 168, 121, 0.25);
+  border-radius: 3px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: rgba(199, 168, 121, 0.45);
+}
